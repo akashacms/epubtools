@@ -52,7 +52,7 @@
     "sprintf-js": "^1.1.2",
     "text-statistics": "0.1.1",
     "tiny-glob": "0.2.9",
-    "unzipper": "0.10.11",
+    "unzipper": "0.12.4",
     "uuid": "14.0.0"
   },
   "devDependencies": {
